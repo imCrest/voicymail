@@ -1,0 +1,5 @@
+<lint>
+    <issue id="IconLocation">
+        <ignore path="src/main/res/drawable/dev_pfp.jpg" />
+    </issue>
+</lint>

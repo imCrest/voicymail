@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" role="img" aria-labelledby="title desc">
+  <title id="title">From ringing to pickup</title>
+  <desc id="desc">After the Telecom timeout, Voicymail plays the greeting on the telephony uplink and transcribes the downlink. Picking up returns the call to the stock dialer.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".5">
+      <stop stop-color="#091c36"/><stop offset="1" stop-color="#063656"/>
+    </linearGradient>
+    <linearGradient id="route">
+      <stop stop-color="#57acff"/><stop offset="1" stop-color="#52efdd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="244" fill="url(#night)" rx="28"/>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="url(#route)" stroke-width="3" d="M169 88H295m-8 -8 8 8 -8 8M401 88H539m-8 -8 8 8 -8 8M645 88H783m-8 -8 8 8 -8 8M889 88H1027m-8 -8 8 8 -8 8"/>
+    <g fill="#103957" stroke-width="2.5">
+      <circle cx="116" cy="88" r="42" stroke="#57acff"/>
+      <circle cx="348" cy="88" r="42" stroke="#56bdff"/>
+      <circle cx="592" cy="88" r="42" stroke="#54d1f7"/>
+      <circle cx="836" cy="88" r="42" stroke="#50e1e8"/>
+      <circle cx="1080" cy="88" r="42" stroke="#52efdd"/>
+    </g>
+    <g stroke-width="3.8">
+      <path stroke="#95ccff" d="M100 101h32l-4-7v-9a12 12 0 0 0-24 0v9zM112 107q4 4 8 0M116 73v-5M96 84q0-9 6-14M136 84q0-9-6-14"/>
+      <path stroke="#95d6ff" d="M331 92a17 17 0 1 0 34 0a17 17 0 1 0-34 0M343 67h10M348 67v7M348 83v9l7 4M361 79l4-4"/>
+      <path stroke="#85ebff" d="M582 101V71m-10 10 10-10 10 10M596 94v10m7-16v22m7-14v6"/>
+      <path stroke="#82f4f1" d="M846 73v30m-10-10 10 10 10-10M816 74h18m-18 9h13m-13 9h8m-8 9h11"/>
+      <path stroke="#81ffe9" d="M1063 72l7-3 7 11-6 6q4 9 13 13l6-6 11 7-3 7q-2 4-9 2-22-7-28-29-2-6 2-8Z"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g font-size="25" font-weight="700" fill="#f5fbff">
+      <text x="116" y="172">Ringing</text>
+      <text x="348" y="172">Telecom timeout</text>
+      <text x="592" y="172">Telephony TX</text>
+      <text x="836" y="172">Telephony RX</text>
+      <text x="1080" y="172">Pick up</text>
+    </g>
+    <g font-size="20" fill="#b0d7ee">
+      <text x="116" y="204">Incoming call</text>
+      <text x="348" y="204">5–30 seconds</text>
+      <text x="592" y="204">Uplink greeting</text>
+      <text x="836" y="204">Downlink transcription</text>
+      <text x="1080" y="204">Stock dialer</text>
+    </g>
+  </g>
+</svg>

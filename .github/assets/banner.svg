@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Voicymail</title>
+  <desc id="description">Live voicemail for rooted Android 17. Arm64, libxposed API 102.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".5">
+      <stop stop-color="#091c36"/><stop offset=".6" stop-color="#062745"/><stop offset="1" stop-color="#054873"/>
+    </linearGradient>
+    <linearGradient id="ocean" x2=".85" y2="1">
+      <stop stop-color="#67fff3"/><stop offset=".5" stop-color="#02b9ed"/><stop offset="1" stop-color="#0848c5"/>
+    </linearGradient>
+    <linearGradient id="glass" x1=".28" x2=".42" y2="1">
+      <stop stop-color="#fff"/><stop offset=".58" stop-color="#edffff" stop-opacity=".73"/><stop offset="1" stop-color="#c2fff8" stop-opacity=".41"/>
+    </linearGradient>
+    <linearGradient id="tide">
+      <stop offset=".13" stop-color="#5ecfff" stop-opacity="0"/><stop offset=".45" stop-color="#5ecfff"/><stop offset="1" stop-color="#4df8e5"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="512" height="512" rx="126"/></clipPath>
+    <clipPath id="frame"><rect width="1200" height="320" rx="32"/></clipPath>
+    <path id="wave" d="M730 161 C820 161 822 53 893 53 S967 260 1050 260 S1153 84 1240 84"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#night)"/>
+    <g fill="none" stroke="url(#tide)" stroke-width="1.8" opacity=".48">
+      <use xlink:href="#wave" transform="matrix(1 0 0 1.55 0 -81)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 1.4 0 -58)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 1.25 0 -35)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 1.1 0 -12)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 .95 0 11)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 .8 0 34)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 .65 0 57)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 .5 0 80)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 .35 0 103)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 .2 0 126)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 .05 0 149)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 -.1 0 172)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 -.25 0 195)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 -.4 0 218)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 -.55 0 241)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 -.7 0 264)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 -.85 0 287)"/>
+      <use xlink:href="#wave" transform="matrix(1 0 0 -1 0 310)"/>
+    </g>
+    <use xlink:href="#wave" fill="none" stroke="url(#tide)" stroke-width="4"/>
+    <circle cx="1050" cy="260" r="15" fill="#67fff3" opacity=".2"/>
+    <circle cx="1050" cy="260" r="6" fill="#d1fffb"/>
+  </g>
+  <g transform="translate(56 56) scale(.40625)" clip-path="url(#tile)">
+    <rect width="512" height="512" fill="url(#ocean)"/>
+    <circle cx="393" cy="70" r="229" fill="#fff" opacity=".17"/>
+    <circle cx="75" cy="507" r="263" fill="#004879" opacity=".12"/>
+    <path d="M98 212C130 146 189 117 256 117S382 146 414 212C422 230 415 243 398 250L360 265C344 271 329 266 323 250L312 220C306 202 290 199 256 199S206 202 200 220L189 250C183 266 168 271 152 265L114 250C97 243 90 230 98 212Z" fill="url(#glass)" stroke="#fff" stroke-width="3"/>
+    <path d="M187 331v12M210 316v42M233 325v24M256 301v72M279 319v36M302 311v52M325 331v12" fill="none" stroke="#fff" stroke-width="11.5" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="306" y="130" font-size="84" letter-spacing="-3" font-weight="700" fill="#fff">Voicymail</text>
+    <text x="310" y="178" font-size="30" fill="#c5eaff">Live voicemail for rooted Android</text>
+    <g transform="translate(310 207)" font-size="20" font-weight="600" text-anchor="middle" fill="#dbfaff">
+      <g stroke="#357092" fill="#103c5b">
+        <rect width="144" height="42" rx="21"/><rect x="156" width="136" height="42" rx="21"/><rect x="304" width="180" height="42" rx="21"/>
+      </g>
+      <text x="72" y="28">Android 17</text><text x="224" y="28">arm64-v8a</text><text x="394" y="28">libxposed 102</text>
+    </g>
+  </g>
+</svg>
